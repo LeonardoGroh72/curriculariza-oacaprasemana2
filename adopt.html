@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Formulário de Adoção – ACAPRA</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Cabeçalho -->
+  <header class="site-header">
+        <a href="history.html"> 
+      <img class="Logo" src="imagem/Logo.png"alt="">
+    </a>
+    <nav class="navbar">
+      <nav class="navbar">
+      <ul class="nav-list">
+        <li><a class="nav-link" href="index.html">História e Missão</a></li>
+        <li><a class="nav-link" href="donations.html">Doações</a></li>
+        <li><a class="nav-link" href="stories.html">História</a></li>
+        <li><a class="nav-link" href="stats.html">Estatísticas</a></li>
+        <li><a class="nav-link" href="news.html">Notícias</a></li>
+        <li><a class="nav-link active" href="abuse.html">Maus-Tratos</a></li>
+        <li><a class="nav-link" href="adopt.html">Adote</a></li>
+        <li><a class="nav-link active" href="contact.html">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+    <br><br>
+    <!-- Conteúdo principal -->
+  <main class="form-container">
+    <section class="adoption-section">
+      <h1>Formulário de Adoção - ACAPRA</h1>
+      <p>Estamos felizes com seu interesse em adotar um novo amigo!<br><br>
+      Preencha o formulário com atenção — nossas equipes entrarão em contato o mais breve possível.</p><br>
+
+      <form id="form-adocao" action="#" method="post" enctype="multipart/form-data">
+        <fieldset>
+          <legend>Informações básicas</legend>
+
+          <label for="interesse">Animal de interesse:</label>
+          <select id="interesse" name="interesse" required>
+            <option value="" disabled selected>Selecione...</option>
+            <option value="Cachorro">Cachorro</option>
+            <option value="Gato">Gato</option>
+          </select>
+
+          <label for="nome_completo">Nome completo:</label>
+          <input type="text" id="nome_completo" name="nome_completo" placeholder="Seu nome completo" required>
+
+          <label for="telefone">Telefone para contato:</label>
+          <input type="tel" id="telefone" name="telefone" placeholder="(47) 99999-9999" required>
+
+          <label for="idade">Sua idade:</label>
+          <input type="number" id="idade" name="idade" min="18" placeholder="Ex: 25" required>
+
+          <label for="endereco">Endereço completo (incluindo CEP):</label>
+          <textarea id="endereco" name="endereco" rows="2" placeholder="Rua, número, bairro, cidade, CEP" required></textarea>
+        </fieldset>
+
+        <fieldset>
+          <legend>Sobre sua residência e animais</legend>
+
+          <label>Todos na residência concordam com a adoção?</label>
+          <div class="radio-group">
+            <label><input type="radio" name="concordam" value="Sim" required> Sim</label>
+            <label><input type="radio" name="concordam" value="Não"> Não</label>
+          </div>
+
+          <label for="outros_animais">Tem outros animais? Se sim, quais e quantos:</label>
+          <input type="text" id="outros_animais" name="outros_animais" placeholder="Ex: 2 cães e 1 gato">
+
+          <label>Esses animais são castrados e vacinados?</label>
+          <div class="radio-group">
+            <label><input type="radio" name="castrados_vacinados" value="Sim" required> Sim</label>
+            <label><input type="radio" name="castrados_vacinados" value="Não"> Não</label>
+          </div>
+
+          <label for="tipo_moradia">Tipo de moradia:</label>
+          <input type="text" id="tipo_moradia" name="tipo_moradia" placeholder="Casa própria, apartamento alugado..." required>
+        </fieldset>
+
+        <fieldset>
+          <legend>Condições e termos</legend>
+
+          <label for="renda">Renda mensal aproximada:</label>
+          <input type="text" id="renda" name="renda" placeholder="Ex: R$ 3.000,00">
+
+          <label>Você possui condições físicas e financeiras para manter um pet?</label>
+          <div class="radio-group">
+            <label><input type="radio" name="condicoes" value="Sim" required> Sim</label>
+            <label><input type="radio" name="condicoes" value="Não"> Não</label>
+          </div>
+
+          <label>Adoção inclui castração e vacinação obrigatórias. Você concorda?</label>
+          <div class="radio-group">
+            <label><input type="radio" name="obrigatorio" value="Sim" required> Sim</label>
+            <label><input type="radio" name="obrigatorio" value="Não"> Não</label>
+          </div>
+
+          <label for="documentos">Envie seus documentos (RG, comprovante de residência e renda):</label>
+          <input type="file" id="documentos" name="documentos" multiple accept=".pdf,.jpg,.png">
+        </fieldset>
+
+        <button type="submit" class="submit-button">📨 Enviar Formulário</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="site-footer">
+    <div class="contact">
+      <div>📞 (47) 99911-652</div>
+      <div>📍 Rua Florianópolis, Bairro Primeiro de Maio – Brusque/SC</div>
+      <div>📸 <a href="https://www.instagram.com/acaprabrusquesc/" target="_blank">@acaprabrusquesc</a></div>
+    </div>
+    <p class="footer-credit">Desenvolvido em parceria com ACAPRA</p>
+  </footer>
+</body>
+</html>
